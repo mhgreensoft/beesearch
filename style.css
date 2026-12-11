@@ -65,6 +65,11 @@ strong { color: var(--ink); }
 .hero p { max-width: 520px; font-size: 17px; }
 .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; margin-top: 8px; }
 .links a { font-weight: 600; padding: 10px 0; }
+/* Privacy policies: one row per language, one link per platform. */
+.policies { display: flex; flex-direction: column; align-items: center; margin-top: 8px; }
+.policies > div { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 20px; }
+.policies span { color: var(--ink); font-weight: 600; }
+.policies a { font-weight: 600; padding: 10px 0; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 footer .wrap { padding-top: 20px; padding-bottom: 32px; }
 @media (max-width: 760px) {
